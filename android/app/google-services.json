@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1041875823519",
+    "project_id": "grad2-e901c",
+    "storage_bucket": "grad2-e901c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1041875823519:android:6757344de8ab45d2b86baa",
+        "android_client_info": {
+          "package_name": "com.example.grad2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIaJlmxhpoOFG7euqwIwobzpJjm9OvXXQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
